@@ -1,18 +1,11 @@
-import React from 'react'
-
 const Footer = () => {
-    return (
-        <div className='bg-slate-800 text-white flex flex-col justify-center items-center  w-full'>
-            <div className="logo font-bold text-white text-2xl">
-                <span className='text-blue-500'> &lt;</span>
-
-                <span>Pass</span><span className='text-blue-500'>OP/&gt;</span>
-
-
-            </div>
-            <div className='flex justify-center items-center'> Created with <img className='w-7 mx-2' src="icons/heart.png" alt="" /> by Snippet-Vansh</div>
-        </div>
-    )
+  return (
+    <footer className="border-t border-slate-200 bg-white">
+      <div className="mycontainer flex min-h-20 items-center justify-center py-5 text-center text-sm text-slate-500">
+        Made with care by <span className="ml-1 font-semibold text-slate-700">Snippet-Vansh</span>
+      </div>
+    </footer>
+  )
 }
 
 export default Footer
